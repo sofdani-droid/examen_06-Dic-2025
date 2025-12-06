@@ -8,7 +8,7 @@
    * Acompaña una presentación con lo explorado en precios y comparación con Encarnación Paraguay.
    
    ### Se adjunta el Manual de Protocolo
-   [[Infome Precios comparados y Recomendaciones]( AQUI VA LA DIRECCION COMPARTIDA DEL ARCHIVO)]
+   [[Infome Precios comparados y Recomendaciones]( https://docs.google.com/document/d/1rljswBZX75_KJxECMN8s43HUXcW7V8ILaVFY43q8GU4/edit?usp=sharing)]
    ### Presentaciones armadas
-   [[Presentaciones sobre Precios comparados y Recomendaciones]( AQUI VA LA DIRECCION PRESENTACIONES REALIZADAS)]
+   [[Presentaciones sobre Precios comparados y Recomendaciones](https://gamma.app/docs/Analisis-de-Precios-Navidenos-Posadas-vs-Encarnacion-95ievz9e7t9ych6)]
 # examen_06-Dic-2025
